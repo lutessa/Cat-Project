@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #484848;
+    color: #308d46;
+    /* text-align: center; */
+    background-image: url(/src/assets/catBackground.png); 
+    /* background-repeat: no-repeat;
+    background-position: right 50%; */
+
+}
+
+/* h1 {
+    margin-top: 40px;
+} */
+footer{
+  position: fixed;
+  bottom: 0;
+  /* width: 100%; */
+}
+.header{
+  display: flex;
+  align-items: center;
+  /* justify-content: space-around; */
+  justify-content: center;
+  /* height: 100px; */
+  height: 10vh;
+  background-color: #273239;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.25),0px 1px 2px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+  /* position: sticky;
+  top: 0; */
+}
+
+.header > span{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.nav-list-item {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  margin-right: 10px;
+}
+
+.header-logo{
+  /* width:400px; */
+  height: 90%;
+  max-height: 400px;
+  align-items: center;
+  object-fit: contain;
+}
+main > h1{
+  display:flex;
+  justify-content: center;
+}
+.cats{
+  display:flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.cat-Card {
+
+  flex-basis: 225px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 13px;
+  padding-bottom: 20px;
+  background-color: white;
+  position: relative;
+}
+.cat-Card > img{
+  width: 100%;
+  height: auto;
+  max-height: 65%;
+  border-radius: 5px;
+}
+
+.favButton {
+  width: 30px;
+  /* height: 30px; */
+  border: none;
+  background: transparent;
+}
+
+.likesButton{
+  border: none;
+  background: transparent;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  /* align-content:; */
+}
+.favButton > img{
+  width: 100%;
+  /* height: auto; */
+}
+
+.ArrTutorial{
+  margin:15px;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
